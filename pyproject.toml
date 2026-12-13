@@ -1,0 +1,19 @@
+[project]
+name = "duck-vault"
+version = "0.1.0"
+description = "Duck themed vault"
+readme = "README.md"
+authors = [
+    { name = "Agnieszka", email = "145929660+AguxKuroko@users.noreply.github.com" }
+]
+requires-python = ">=3.14.2,<=3.15.0"
+dependencies = [
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+duck-vault = "duck_vault:main"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
